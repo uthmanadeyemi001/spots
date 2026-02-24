@@ -1,0 +1,669 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    height: 12vh;
+    width: 100%;
+    background-color:black;
+}
+.headcon{
+    justify-content: space-evenly;
+    display: flex;
+    gap: 30vw;
+}
+.spotify-logo{
+    display: flex;
+}
+.spotify-logo img{
+    width: 14vh;
+    height: 12vh;
+    display: flex;
+}
+.spotify-logo h2{
+    margin-top:4vh;
+    color: white;
+}
+.menucon{
+    display: flex;
+}
+.menu{
+    position: relative;
+    list-style: none;
+    top: 4vh;
+    font-size: 20px;
+    display: flex;
+    gap: 4vw;
+    color: white;
+    pointer-events: all;
+
+}
+.menu1{
+      position: relative;
+    list-style: none;
+    top: 4vh;
+    font-size: 20px;
+    display: flex;
+    gap: 4vw;
+    color: white;
+    pointer-events:stroke;
+
+}
+.menu2{
+       position: relative;
+    list-style: none;
+    top: 4vh;
+    font-size: 20px;
+    display: flex;
+    gap: 4vw;
+    color: white;
+    pointer-events: all;
+
+}
+.menu3 i{
+    color: white;
+    top:9vh ;
+    font-size: 20px;
+    
+}
+.menu3{
+    color: white;
+    top: 4vh;
+}
+.menu4{
+       position: relative;
+    list-style: none;
+    top: 4vh;
+    font-size: 20px;
+    display: flex;
+    gap: 4vw;
+    color: white;
+    pointer-events: all;
+}
+.menu5{
+    color: white;
+    text-decoration: none;
+       position: relative;
+    list-style: none;
+    top: 4vh;
+    font-size: 20px;
+    display: flex;
+    gap: 4vw;
+    
+    pointer-events: all;
+    
+}
+.menu2 a{
+   color: white;
+    text-decoration:none;  
+}
+.menu2 a:hover{
+    color: green;
+}
+
+.menu5 a{
+    color: white;
+    text-decoration: none;
+}
+.menu5 a:hover{
+    color: green;
+}
+.menu5:hover{
+    color: green;
+}
+.sub-menu{
+    position: absolute;
+    width: 25vw;
+    
+    height: 50vh;
+    background-color: black;
+    color: white;
+    list-style: none;
+    font-size: 18px;
+    display: none;
+    top: 10vh;
+    
+}
+.sub-menu li{
+    font-size: 25px;
+    font-size: poppins;
+}
+.one{
+    text-align: left;
+}
+
+.one:hover{
+    background-color:rgb(18,18,18);
+
+}
+.coup:hover{
+    background-color:rgb(36,36,36);
+}
+.sub-menu p{
+    font-size: 15px;
+    color: gray;
+}
+.menu:hover .sub-menu{
+    display: block;
+}
+
+.menu1:hover{
+    color: green;
+}
+.menu2:hover{
+    color: green;
+}
+.menu3:hover{
+    color: green;
+}
+.menu4:hover{
+    color: green;
+}
+.menu5:hover{
+    color: green;
+}
+
+.menu:hover{
+  color: green;  
+}
+.bars{
+    display: none;
+}
+.euro{
+    background: linear-gradient(to top,rgb(18,18,18),rgb(18,18,18),rgb(18,18,18),rgb(18,18,18),rgb(146,140,245));
+    height: 90vh;
+    width: 100%;
+}
+.first-con{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 15vh;
+}
+.euro-con {
+    color: white;
+    font-family:sans-serif;
+    width: 37vw;
+    margin-left: 6vw;
+}
+.euro-con h2{
+    font-size: 50px;
+    font-weight:700 ;
+}
+.euro-con p{
+    font-size: 12px;
+    color: gray;
+}
+.but-con{
+    padding-top: 5vh;
+    display: flex;
+    gap: 2vw;
+}
+.hero-con img{
+    width: 60vw;
+    height: 70vh;
+    margin-top: -7vw;
+}
+.Try{
+    background-color: none;
+    width: 15vw;
+    height: 8vh;
+    font-weight: 400;
+    background-color:rgb(151,145,255);
+    border-radius: 25px;
+    font-size: 18px;
+}
+.Try:hover{
+    animation:normal;
+}
+.View{
+     background-color: none;
+    width: 13vw;
+    height: 8vh;
+    background-color:black;
+    border-radius: 25px;
+    font-size: 18px;
+    color: white;
+}
+.offer-con{
+    padding-top: 5vh;
+    font-size: 15px;
+    width: 35vw;
+}
+.offer a{
+    color: white;
+}
+.offer{
+    font-size: 15.8px;
+}
+.sec-con{
+    height: 400vh;
+    background-color:rgb(18,18,18);
+    text-align: center;
+}
+.experi-con{
+     text-align: center;
+}
+.experi-con hr{
+    width: 40vw;
+    margin-left: 30vw;
+    background-color: white;
+    color: white;
+}
+.experi-con h2{
+    color: white;
+    font-size:45px ;
+    font-weight: 600;
+}
+.experi-con h3{
+    color:white;
+    font-size: 25px;
+    font-weight: 400;
+}
+.tab{
+    color: white;
+    margin-top: 15vh;
+    display: flex;
+    justify-content: center;
+    gap: 10vw;
+    
+}
+.tab1{
+    width: 10vw;
+    padding-top: 12vh;
+    font-size: 20px;
+}
+.tab2{
+    width: 2vw;
+    height: 10vh;
+    font-size: 20px;
+}
+.tab3{
+    width: 7vw;
+    height: 20vh;
+    font-size: 20px;
+}
+.affor-con{
+    justify-content: center;
+    margin-top: 10vh;
+}
+.affor-con h2{
+    font-size: 40px;
+    font-weight: 650;
+    color: white;
+}
+.affor-con h3{
+    font-size: 16px;
+    text-align: center;
+    color: white;
+    width: 90vw;
+    padding-left: 20vw;
+    padding-right: 10vw;
+    padding-top: 5vh;
+    
+}
+.affor-con hr{
+     justify-content: center;
+     text-align: center;
+     margin-left: 30vw;
+     width: 40vw;
+     background-color: grey;
+     color: white;
+}
+.data{
+    display: flex;
+    justify-content: center;
+    gap: 10vw;
+    color: white;
+}
+.data i{
+    font-size: 30px;
+}
+data td{
+    font-size: 30px;
+    text-decoration: underline;
+}
+.card{
+    width: 5vw;
+    height: 7vh;
+    justify-content: center;
+}
+.card1{
+    width: 7vw;
+    height: 6vh;
+    background-color: white;
+    border-radius: 10px;
+    justify-content: left;
+    padding-right: 4vw;
+}
+.card1 img{
+width: 7vw;
+height: 6vh;
+}
+.card2{
+    width: 7vw;
+    height: 6vh;
+    background-color: white;
+    border-radius: 10px;
+}
+.card2 img{
+width: 7vw;
+height: 6vh;
+}
+
+.card img{
+   width: 8vw;
+   height: 6vh;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 3vw;
+}
+.lists{
+    margin-top: 15vh;
+    display:flex ;
+    text-align: center;
+    justify-content: space-around;
+    margin-right:20vw;
+}
+.lists h3{
+    font-size: 30px;
+}
+.list{
+    width:40vw;
+    color: white;
+    list-style-type: armenian;
+}
+.pay-con{
+    margin-top: 10vh;
+    display: flex;
+    justify-content: center;
+    justify-content:space-evenly
+}
+.unorder{
+    justify-content: left;
+    list-style: none;
+    height: 5vh;
+    color: black;
+    background-color:rgb(255,210,215);
+    width: 15vw;
+    border-radius:7px 0px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.unorder2{
+    justify-content: left;
+    list-style: none;
+    height: 5vh;
+    color: black;
+    background-color:rgb(196,177,212);
+    width: 15vw;
+    border-radius:7px 0px;
+    font-size: 20px;
+    font-weight: 600;}
+.unorder3{
+    justify-content: left;
+    list-style: none;
+    height: 5vh;
+    color: black;
+    background-color:rgb(255,210,215);
+    width: 15vw;
+    border-radius:7px 0px;
+    font-size: 20px;
+    font-weight: 600; 
+}
+
+.subs{
+  height:100vh;
+   width: 28vw;
+   border-radius: 20px;
+   background-color: rgb(36,36,36);
+   color: white;
+}
+
+.premium i{
+    font-size: 28px;
+
+}
+.premium{
+    margin-top: 40px;
+    font-size: 20px;
+    text-align: left;
+    padding-left: 1vw;
+}
+.premium h3{
+    font-size: 45px;
+    font-weight: 600;
+    padding-top: 2vh;
+    color:rgb(255,210,215) ;
+}
+.premium p{
+    color:gray;
+    font-size: 18px;
+    
+}
+.premium hr{
+    padding-right: 2vw;
+}
+.cancel{
+    font-size: 30px;
+}
+.cancel p{
+    font-size: 18px;
+    color: gray;}
+.ul-sec{
+    list-style: lower-roman;
+}
+.any{
+    font-size: 18px;
+    padding-top: 10px;
+    text-align: left;
+    line-height: none;
+}
+.lasttry p{
+    font-size: 12px;
+    color: gray;
+    padding-top: 15px;  
+    font-weight: 600;
+    text-align: center;
+
+}
+.lasttry button{
+    margin-top: 30px;
+    width: 25vw;
+    height: 8vh;
+    background-color:rgb(255,210,215);
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: 500;
+    border: none;
+}                                                       
+
+.subs1{
+  height:100vh;
+   width: 28vw;
+   border-radius: 20px;
+   background-color: rgb(36,36,36);
+   color: white;
+}
+.premium1 i{
+    font-size: 28px;
+
+}
+.premium1{
+    margin-top: 40px;
+    font-size: 20px;
+    text-align: left;
+    padding-left: 1vw;
+}
+.premium1 h3{
+    font-size: 45px;
+    font-weight: 600;
+    padding-top: 2vh;
+    color:rgb(196,177,212);
+}
+.premium1 p{
+    color:gray;
+    font-size: 18px;
+    
+}
+.premium1 hr{
+    padding-right: 2vw;
+}
+.cancel{
+    font-size: 30px;
+}
+.cancel p{
+    font-size: 18px;
+    color: gray;
+}
+.any1{
+    font-size: 18px;
+    padding-top: 10px;
+    text-align: left;
+    line-height: none;
+}
+.lasttry1 p{
+    font-size: 14px;
+    color: gray;
+    padding-top: 15px;
+    font-weight: 600;
+    text-align: center;
+}
+.lasttry1 button{
+    margin-top: 30px;
+    width: 25vw;
+    height: 8vh;
+    background-color:rgb(196,177,212);
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: 500;
+    border: none;
+}    
+.ul-sec{
+    list-style: lower-roman;
+}
+.subs2{
+  height:100vh;
+   width: 28vw;
+   border-radius: 20px;
+   background-color: rgb(36,36,36);
+   color: white;
+}
+.hea{
+    display: flex;
+}
+.premium i{
+    font-size: 28px;
+
+}
+.premium2{
+    margin-top: 40px;
+    font-size: 30px;
+    text-align: left;
+    padding-left: 1vw;
+}
+.premium2 h3{
+    font-size: 45px;
+    font-weight: 600;
+    padding-top: 2vh;
+    color:rgb(255,200,98);
+}
+.premium2 p{
+    color:gray;
+    font-size: 18px;
+    
+}
+.premium2 hr{
+    padding-right: 2vw;
+}
+.hea{
+    display: flex;
+}
+.premium i{
+    font-size: 28px;
+
+}
+.premium3{
+    margin-top: 40px;
+    font-size: 30px;
+    text-align: left;
+    padding-left: 1vw;
+}
+.premium3 h3{
+    font-size: 45px;
+    font-weight: 600;
+    padding-top: 2vh;
+    color:rgb(255,200,98);
+}
+.premium p{
+    color:gray;
+    font-size: 18px;
+    
+}
+.premium3 hr{
+    padding-right: 2vw;
+}
+.cancel{
+    font-size: 30px;
+}
+.cancel p{
+    font-size: 18px;
+    color: gray;
+}
+    .any2{
+    font-size: 18px;
+    padding-top: 10px;
+    text-align: left;
+    line-height: none;
+}
+.lasttry2 p{
+    font-size: 14px;
+    color: gray;
+    padding-top: 15px;
+    font-weight: 600;
+    text-align: center;
+}
+.lasttry2 button{
+    margin-top: 30px;
+    width: 25vw;
+    height: 8vh;
+    background-color:rgb(255,200,98);
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: 500;
+    border: none;
+}    
+.lastsub{
+    width: 28vw;
+    height: 80vh;
+    background-color:rgb(36,36,36);
+    margin-top: 10vh;
+    border-radius: 25px;
+    justify-self: center;
+}
+.ul-sec{
+    list-style: lower-roman;
+}
+.accordion-button{
+    color: white;
+    font-size: 19.5px;
+    font-weight: 600;
+}
+.accordion-body{
+    font-size: 17px;
+    background-color: rgb(31,31,31);
+    color: white;
+}
+
+@media (max-width:(500px)) {
+    .menucon{
+        display: none;
+    }
+    .pay-con{
+    flex-wrap: wrap;
+    }
+    
+}
+
+
